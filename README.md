@@ -1,8 +1,8 @@
 # Turkey Escape — Thanksgiving Getaway
 
-![bounty](https://make.fun/badge/turkey-run-game-01.svg)
-![rank](https://make.fun/badge/turkey-run-game-01/kimi-havery/TurkeyEscapeGame/rank.svg)
-![reward](https://make.fun/badge/turkey-run-game-01/kimi-havery/TurkeyEscapeGame/reward.svg)
+[![bounty](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01.svg)
+[![rank](https://make.fun/badge/turkey-run-game-01/kimi-havery/TurkeyEscapeGame/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/kimi-havery/TurkeyEscapeGame/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
 
 A complete, original turkey escape game for the [make.fun bounty](https://make.fun/bounty/turkey-run-game-01) "Make the best turkey escape game". You are a turkey on Thanksgiving morning. The farmer is coming for you, the ovens are hot and the carving knives are falling — run from the farmyard, through the barn, into the kitchen, and get 1000 m away before he catches you.
 
